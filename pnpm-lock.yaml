@@ -195,8 +195,8 @@ importers:
         specifier: 4.4.0
         version: 4.4.0(solid-js@1.9.20)
       '@solid-primitives/timer':
-        specifier: 1.4.4
-        version: 1.4.4(solid-js@1.9.20)
+        specifier: 1.5.1
+        version: 1.5.1(solid-js@1.9.20)
       '@tailwindcss/vite':
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0))
@@ -821,8 +821,8 @@ packages:
       solid-start:
         optional: true
 
-  '@solid-primitives/timer@1.4.4':
-    resolution: {integrity: sha512-Ayjyb3+v1hyU92vuLUN0tVHq2mmTCPGxSDLGJMsDydRqx9ZfJIc9xj6cxK4XvdY3pif3ps2mIv52pjgToybEpQ==}
+  '@solid-primitives/timer@1.5.1':
+    resolution: {integrity: sha512-rUr2bBNHm35qeEUKvvj7uVzGHHk5nRCTVXamN7SuVYSNZ9cG8Vi4K87OSfbMSntxSup8/5nyiREPKdMFENI5Ew==}
     peerDependencies:
       solid-js: ^1.6.12
 
@@ -1959,7 +1959,7 @@ snapshots:
       '@solid-primitives/utils': 6.4.1(solid-js@1.9.20)
       solid-js: 1.9.20
 
-  '@solid-primitives/timer@1.4.4(solid-js@1.9.20)':
+  '@solid-primitives/timer@1.5.1(solid-js@1.9.20)':
     dependencies:
       solid-js: 1.9.20
 
