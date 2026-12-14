@@ -33,7 +33,7 @@
 		"url-parse-lax": "6.0.0"
 	},
 	"devDependencies": {
-		"@tauri-apps/cli": "2.13.0",
+		"@tauri-apps/cli": "2.13.1",
 		"@types/node": "26.6.12",
 		"@types/url-parse-lax": "5.0.2",
 		"fallow": "3.57.0",
