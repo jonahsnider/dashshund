@@ -18,7 +18,7 @@
 		"typecheck": "tsc -b"
 	},
 	"dependencies": {
-		"@fontsource/geist-mono": "5.3.1",
+		"@fontsource/geist-mono": "6.0.0",
 		"@solid-primitives/storage": "4.4.0",
 		"@solid-primitives/timer": "1.5.1",
 		"@tailwindcss/vite": "4.3.5",
