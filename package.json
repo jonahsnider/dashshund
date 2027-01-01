@@ -39,7 +39,7 @@
 		"fallow": "3.59.1",
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
-		"tsrs": "7.1.0",
+		"tsrs": "7.1.1",
 		"typescript": "7.1.2",
 		"vite": "8.4.6",
 		"vite-plugin-solid": "2.11.17"
