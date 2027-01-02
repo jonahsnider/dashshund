@@ -27,6 +27,6 @@ jobs:
           - name: Lint
             run: pnpm lint
           - name: Check unused code and dependencies
-            uses: fallow-rs/fallow@24e8f4ba29795d510fa75364f3ed530817eb8e83 # v3.59.1
+            uses: fallow-rs/fallow@2333a95ebbbe30afa69d7f91d8dd64cced1ff7d6 # v4.3.0
           - name: Build frontend
             run: pnpm build:frontend
