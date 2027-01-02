@@ -36,7 +36,7 @@
 		"@tauri-apps/cli": "2.13.1",
 		"@types/node": "26.6.12",
 		"@types/url-parse-lax": "5.0.2",
-		"fallow": "3.59.1",
+		"fallow": "4.2.0",
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
 		"tsrs": "7.1.2",
